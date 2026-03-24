@@ -1,0 +1,177 @@
+<session jtag_chain="Cyclone 10 LP Evaluation Kit [3-1]" jtag_device="@1: 10CL025(Y|Z)/EP3C25/EP4CE22 (0x020F30DD)" sof_file="">
+  <display_attributes is_max_probe_read_interval="1" is_write_immediate="1" probe_read_interval="1" probe_read_interval_units="s"/>
+  <instance enable_logging="true" entity_name="NONE" is_auto_node="true" name="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|altsource_probe:issp_impl">
+    <node_ip_info instance_id="0" mfg_id="110" node_id="9" version="0"/>
+    <sources>
+      <source name="source[0]" value="false"/>
+    </sources>
+    <probes>
+      <probe name="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[0]"/>
+      <probe name="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[1]"/>
+      <probe name="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[2]"/>
+      <probe name="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[3]"/>
+      <probe name="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[4]"/>
+      <probe name="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[5]"/>
+      <probe name="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[6]"/>
+      <probe name="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[7]"/>
+    </probes>
+    <view>
+      <view_node expanded="false" group_name="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[7..0]" index="0" lsb_to_msb="false" node_type="probe" radix="bin" view_type="group_header"/>
+      <view_node expanded="true" index="7" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="6" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="5" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="4" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="3" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="2" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="1" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="0" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="0" node_type="source" view_type="independent"/>
+    </view>
+    <log data="204080010204080010" max_size="8" size="8" time="AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000" width="9"/>
+  </instance>
+  <instance enable_logging="true" entity_name="NONE" is_auto_node="true" name="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|altsource_probe:issp_impl">
+    <node_ip_info instance_id="1" mfg_id="110" node_id="9" version="0"/>
+    <sources>
+      <source name="source[0]" value="false"/>
+    </sources>
+    <probes>
+      <probe name="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[0]"/>
+      <probe name="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[1]"/>
+      <probe name="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[2]"/>
+      <probe name="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[3]"/>
+      <probe name="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[4]"/>
+      <probe name="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[5]"/>
+      <probe name="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[6]"/>
+      <probe name="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[7]"/>
+    </probes>
+    <view>
+      <view_node expanded="false" group_name="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[7..0]" index="0" lsb_to_msb="false" node_type="probe" radix="bin" view_type="group_header"/>
+      <view_node expanded="true" index="7" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="6" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="5" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="4" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="3" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="2" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="1" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="0" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="0" node_type="source" view_type="independent"/>
+    </view>
+    <log data="E6DDAB57BE6DDAB57B" max_size="8" size="8" time="AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000" width="9"/>
+  </instance>
+  <instance enable_logging="true" entity_name="NONE" is_auto_node="true" name="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|altsource_probe:issp_impl">
+    <node_ip_info instance_id="2" mfg_id="110" node_id="9" version="0"/>
+    <sources>
+      <source name="source[0]" value="false"/>
+    </sources>
+    <probes>
+      <probe name="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[0]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[1]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[2]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[3]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[4]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[5]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[6]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[7]"/>
+    </probes>
+    <view>
+      <view_node expanded="false" group_name="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[7..0]" index="0" lsb_to_msb="false" node_type="probe" radix="bin" view_type="group_header"/>
+      <view_node expanded="true" index="7" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="6" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="5" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="4" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="3" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="2" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="1" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="0" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="0" node_type="source" view_type="independent"/>
+    </view>
+    <log data="000000000000000000" max_size="8" size="8" time="AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000" width="9"/>
+  </instance>
+  <instance enable_logging="true" entity_name="NONE" is_auto_node="true" name="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|altsource_probe:issp_impl">
+    <node_ip_info instance_id="3" mfg_id="110" node_id="9" version="0"/>
+    <sources>
+      <source name="source[0]" value="false"/>
+    </sources>
+    <probes>
+      <probe name="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[0]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[1]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[2]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[3]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[4]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[5]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[6]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[7]"/>
+    </probes>
+    <view>
+      <view_node expanded="false" group_name="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[7..0]" index="0" lsb_to_msb="false" node_type="probe" radix="bin" view_type="group_header"/>
+      <view_node expanded="true" index="7" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="6" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="5" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="4" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="3" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="2" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="1" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="0" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="0" node_type="source" view_type="independent"/>
+    </view>
+    <log data="000000000000000000" max_size="8" size="8" time="AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000" width="9"/>
+  </instance>
+  <instance enable_logging="true" entity_name="NONE" is_auto_node="true" name="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|altsource_probe:issp_impl">
+    <node_ip_info instance_id="4" mfg_id="110" node_id="9" version="0"/>
+    <sources>
+      <source name="source[0]" value="false"/>
+    </sources>
+    <probes>
+      <probe name="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[0]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[1]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[2]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[3]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[4]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[5]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[6]"/>
+      <probe name="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[7]"/>
+    </probes>
+    <view>
+      <view_node expanded="false" group_name="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[7..0]" index="0" lsb_to_msb="false" node_type="probe" radix="bin" view_type="group_header"/>
+      <view_node expanded="true" index="7" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="6" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="5" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="4" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="3" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="2" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="1" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="0" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="0" node_type="source" view_type="independent"/>
+    </view>
+    <log data="000000000000000000" max_size="8" size="8" time="AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000" width="9"/>
+  </instance>
+  <instance enable_logging="true" entity_name="NONE" is_auto_node="true" name="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|altsource_probe:issp_impl">
+    <node_ip_info instance_id="5" mfg_id="110" node_id="9" version="0"/>
+    <sources>
+      <source name="source[0]" value="false"/>
+    </sources>
+    <probes>
+      <probe name="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[0]"/>
+      <probe name="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[1]"/>
+      <probe name="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[2]"/>
+      <probe name="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[3]"/>
+      <probe name="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[4]"/>
+      <probe name="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[5]"/>
+      <probe name="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[6]"/>
+      <probe name="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[7]"/>
+    </probes>
+    <view>
+      <view_node expanded="false" group_name="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[7..0]" index="0" lsb_to_msb="false" node_type="probe" radix="bin" view_type="group_header"/>
+      <view_node expanded="true" index="7" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="6" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="5" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="4" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="3" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="2" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="1" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="0" node_type="probe" view_type="group_member"/>
+      <view_node expanded="true" index="0" node_type="source" view_type="independent"/>
+    </view>
+    <log data="000000000000000000" max_size="8" size="8" time="AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000AFCFBB9600000000" width="9"/>
+  </instance>
+</session>

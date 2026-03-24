@@ -1,0 +1,539 @@
+<sld_project_info>
+  <project>
+    <hash md5_digest_80b="38675a3abf53a23287bb"/>
+  </project>
+  <file_info>
+    <file device="10CL025YU256I7G" path="eightbit_computer.sof" usercode="0xFFFFFFFF"/>
+  </file_info>
+  <hub_info hub_ir_width="7" ir_width="4" node_addr_width="4" node_count="8"/>
+  <node_info>
+    <node hpath="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|altsource_probe:issp_impl" instance_id="0" mfg_id="110" node_id="9" sld_node_info="0x486E00" version="0">
+      <parameters>
+        <parameter name="lpm_type" type="string" value="altsource_probe"/>
+        <parameter name="lpm_hint" type="string" value="UNUSED"/>
+        <parameter name="sld_auto_instance_index" type="string" value="YES"/>
+        <parameter name="sld_instance_index" type="dec" value="0"/>
+        <parameter name="SLD_NODE_INFO" type="dec" value="4746752"/>
+        <parameter name="sld_ir_width" type="dec" value="4"/>
+        <parameter name="instance_id" type="string" value="NONE"/>
+        <parameter name="probe_width" type="dec" value="16"/>
+        <parameter name="source_width" type="dec" value="1"/>
+        <parameter name="source_initial_value" type="string" value="0"/>
+        <parameter name="enable_metastability" type="string" value="NO"/>
+      </parameters>
+      <inputs>
+        <port name="probe[0]" source="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[0]"/>
+        <port name="probe[1]" source="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[1]"/>
+        <port name="probe[2]" source="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[2]"/>
+        <port name="probe[3]" source="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[3]"/>
+        <port name="probe[4]" source="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[4]"/>
+        <port name="probe[5]" source="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[5]"/>
+        <port name="probe[6]" source="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[6]"/>
+        <port name="probe[7]" source="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[7]"/>
+        <port name="probe[8]" source="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[8]"/>
+        <port name="probe[9]" source="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[9]"/>
+        <port name="probe[10]" source="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[10]"/>
+        <port name="probe[11]" source="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[11]"/>
+        <port name="probe[12]" source="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[12]"/>
+        <port name="probe[13]" source="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[13]"/>
+        <port name="probe[14]" source="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[14]"/>
+        <port name="probe[15]" source="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|probe[15]"/>
+        <port name="source_clk" source="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|source_clk"/>
+        <port name="source_ena" source="program_counter:pc|test_probes:count_value|altsource_probe_top:in_system_sources_probes_0|source_ena"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_raw_tck" source="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_raw_tck"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_tdi" source="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_tdi"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_usr1" source="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_usr1"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_jtag_state_cdr" source="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_jtag_state_cdr"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_jtag_state_sdr" source="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_jtag_state_sdr"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_jtag_state_e1dr" source="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_jtag_state_e1dr"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_jtag_state_udr" source="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_jtag_state_udr"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_jtag_state_cir" source="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_jtag_state_cir"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_jtag_state_uir" source="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_jtag_state_uir"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_jtag_state_tlr" source="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_jtag_state_tlr"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_clr" source="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_clr"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_ena" source="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_ena"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_ir_in_0_" source="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_ir_in_0_"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_ir_in_1_" source="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_ir_in_1_"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_ir_in_2_" source="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_ir_in_2_"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_ir_in_3_" source="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_ir_in_3_"/>
+      </inputs>
+      <outputs>
+        <port name="source[0]"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_ir_out_0_"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_ir_out_1_"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_ir_out_2_"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_ir_out_3_"/>
+        <port name="jtag.bp.pc_count_value_in_system_sources_probes_0_issp_impl_tdo"/>
+      </outputs>
+    </node>
+    <node hpath="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|altsource_probe:issp_impl" instance_id="1" mfg_id="110" node_id="9" sld_node_info="0x486E01" version="0">
+      <parameters>
+        <parameter name="lpm_type" type="string" value="altsource_probe"/>
+        <parameter name="lpm_hint" type="string" value="UNUSED"/>
+        <parameter name="sld_auto_instance_index" type="string" value="YES"/>
+        <parameter name="sld_instance_index" type="dec" value="0"/>
+        <parameter name="SLD_NODE_INFO" type="dec" value="4746752"/>
+        <parameter name="sld_ir_width" type="dec" value="4"/>
+        <parameter name="instance_id" type="string" value="NONE"/>
+        <parameter name="probe_width" type="dec" value="16"/>
+        <parameter name="source_width" type="dec" value="1"/>
+        <parameter name="source_initial_value" type="string" value="0"/>
+        <parameter name="enable_metastability" type="string" value="NO"/>
+      </parameters>
+      <inputs>
+        <port name="probe[0]" source="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[0]"/>
+        <port name="probe[1]" source="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[1]"/>
+        <port name="probe[2]" source="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[2]"/>
+        <port name="probe[3]" source="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[3]"/>
+        <port name="probe[4]" source="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[4]"/>
+        <port name="probe[5]" source="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[5]"/>
+        <port name="probe[6]" source="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[6]"/>
+        <port name="probe[7]" source="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[7]"/>
+        <port name="probe[8]" source="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[8]"/>
+        <port name="probe[9]" source="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[9]"/>
+        <port name="probe[10]" source="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[10]"/>
+        <port name="probe[11]" source="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[11]"/>
+        <port name="probe[12]" source="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[12]"/>
+        <port name="probe[13]" source="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[13]"/>
+        <port name="probe[14]" source="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[14]"/>
+        <port name="probe[15]" source="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|probe[15]"/>
+        <port name="source_clk" source="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|source_clk"/>
+        <port name="source_ena" source="control_logic:ctrl|test_probes:instruction_v|altsource_probe_top:in_system_sources_probes_0|source_ena"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_raw_tck" source="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_raw_tck"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_tdi" source="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_tdi"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_usr1" source="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_usr1"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_jtag_state_cdr" source="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_jtag_state_cdr"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_jtag_state_sdr" source="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_jtag_state_sdr"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_jtag_state_e1dr" source="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_jtag_state_e1dr"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_jtag_state_udr" source="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_jtag_state_udr"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_jtag_state_cir" source="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_jtag_state_cir"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_jtag_state_uir" source="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_jtag_state_uir"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_jtag_state_tlr" source="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_jtag_state_tlr"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_clr" source="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_clr"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_ena" source="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_ena"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_ir_in_0_" source="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_ir_in_0_"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_ir_in_1_" source="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_ir_in_1_"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_ir_in_2_" source="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_ir_in_2_"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_ir_in_3_" source="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_ir_in_3_"/>
+      </inputs>
+      <outputs>
+        <port name="source[0]"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_ir_out_0_"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_ir_out_1_"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_ir_out_2_"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_ir_out_3_"/>
+        <port name="jtag.bp.ctrl_instruction_v_in_system_sources_probes_0_issp_impl_tdo"/>
+      </outputs>
+    </node>
+    <node hpath="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|altsource_probe:issp_impl" instance_id="2" mfg_id="110" node_id="9" sld_node_info="0x486E02" version="0">
+      <parameters>
+        <parameter name="lpm_type" type="string" value="altsource_probe"/>
+        <parameter name="lpm_hint" type="string" value="UNUSED"/>
+        <parameter name="sld_auto_instance_index" type="string" value="YES"/>
+        <parameter name="sld_instance_index" type="dec" value="0"/>
+        <parameter name="SLD_NODE_INFO" type="dec" value="4746752"/>
+        <parameter name="sld_ir_width" type="dec" value="4"/>
+        <parameter name="instance_id" type="string" value="NONE"/>
+        <parameter name="probe_width" type="dec" value="16"/>
+        <parameter name="source_width" type="dec" value="1"/>
+        <parameter name="source_initial_value" type="string" value="0"/>
+        <parameter name="enable_metastability" type="string" value="NO"/>
+      </parameters>
+      <inputs>
+        <port name="probe[0]" source="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|probe[0]"/>
+        <port name="probe[1]" source="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|probe[1]"/>
+        <port name="probe[2]" source="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|probe[2]"/>
+        <port name="probe[3]" source="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|probe[3]"/>
+        <port name="probe[4]" source="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|probe[4]"/>
+        <port name="probe[5]" source="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|probe[5]"/>
+        <port name="probe[6]" source="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|probe[6]"/>
+        <port name="probe[7]" source="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|probe[7]"/>
+        <port name="probe[8]" source="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|probe[8]"/>
+        <port name="probe[9]" source="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|probe[9]"/>
+        <port name="probe[10]" source="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|probe[10]"/>
+        <port name="probe[11]" source="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|probe[11]"/>
+        <port name="probe[12]" source="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|probe[12]"/>
+        <port name="probe[13]" source="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|probe[13]"/>
+        <port name="probe[14]" source="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|probe[14]"/>
+        <port name="probe[15]" source="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|probe[15]"/>
+        <port name="source_clk" source="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|source_clk"/>
+        <port name="source_ena" source="control_logic:ctrl|test_probes:address_v|altsource_probe_top:in_system_sources_probes_0|source_ena"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_raw_tck" source="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_raw_tck"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_tdi" source="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_tdi"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_usr1" source="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_usr1"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_jtag_state_cdr" source="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_jtag_state_cdr"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_jtag_state_sdr" source="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_jtag_state_sdr"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_jtag_state_e1dr" source="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_jtag_state_e1dr"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_jtag_state_udr" source="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_jtag_state_udr"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_jtag_state_cir" source="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_jtag_state_cir"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_jtag_state_uir" source="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_jtag_state_uir"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_jtag_state_tlr" source="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_jtag_state_tlr"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_clr" source="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_clr"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_ena" source="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_ena"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_ir_in_0_" source="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_ir_in_0_"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_ir_in_1_" source="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_ir_in_1_"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_ir_in_2_" source="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_ir_in_2_"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_ir_in_3_" source="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_ir_in_3_"/>
+      </inputs>
+      <outputs>
+        <port name="source[0]"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_ir_out_0_"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_ir_out_1_"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_ir_out_2_"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_ir_out_3_"/>
+        <port name="jtag.bp.ctrl_address_v_in_system_sources_probes_0_issp_impl_tdo"/>
+      </outputs>
+    </node>
+    <node hpath="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|altsource_probe:issp_impl" instance_id="3" mfg_id="110" node_id="9" sld_node_info="0x486E03" version="0">
+      <parameters>
+        <parameter name="lpm_type" type="string" value="altsource_probe"/>
+        <parameter name="lpm_hint" type="string" value="UNUSED"/>
+        <parameter name="sld_auto_instance_index" type="string" value="YES"/>
+        <parameter name="sld_instance_index" type="dec" value="0"/>
+        <parameter name="SLD_NODE_INFO" type="dec" value="4746752"/>
+        <parameter name="sld_ir_width" type="dec" value="4"/>
+        <parameter name="instance_id" type="string" value="NONE"/>
+        <parameter name="probe_width" type="dec" value="16"/>
+        <parameter name="source_width" type="dec" value="1"/>
+        <parameter name="source_initial_value" type="string" value="0"/>
+        <parameter name="enable_metastability" type="string" value="NO"/>
+      </parameters>
+      <inputs>
+        <port name="probe[0]" source="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|probe[0]"/>
+        <port name="probe[1]" source="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|probe[1]"/>
+        <port name="probe[2]" source="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|probe[2]"/>
+        <port name="probe[3]" source="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|probe[3]"/>
+        <port name="probe[4]" source="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|probe[4]"/>
+        <port name="probe[5]" source="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|probe[5]"/>
+        <port name="probe[6]" source="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|probe[6]"/>
+        <port name="probe[7]" source="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|probe[7]"/>
+        <port name="probe[8]" source="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|probe[8]"/>
+        <port name="probe[9]" source="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|probe[9]"/>
+        <port name="probe[10]" source="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|probe[10]"/>
+        <port name="probe[11]" source="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|probe[11]"/>
+        <port name="probe[12]" source="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|probe[12]"/>
+        <port name="probe[13]" source="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|probe[13]"/>
+        <port name="probe[14]" source="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|probe[14]"/>
+        <port name="probe[15]" source="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|probe[15]"/>
+        <port name="source_clk" source="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|source_clk"/>
+        <port name="source_ena" source="control_logic:ctrl|test_probes:ctrl_v|altsource_probe_top:in_system_sources_probes_0|source_ena"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_raw_tck" source="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_raw_tck"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_tdi" source="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_tdi"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_usr1" source="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_usr1"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_jtag_state_cdr" source="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_jtag_state_cdr"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_jtag_state_sdr" source="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_jtag_state_sdr"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_jtag_state_e1dr" source="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_jtag_state_e1dr"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_jtag_state_udr" source="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_jtag_state_udr"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_jtag_state_cir" source="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_jtag_state_cir"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_jtag_state_uir" source="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_jtag_state_uir"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_jtag_state_tlr" source="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_jtag_state_tlr"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_clr" source="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_clr"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_ena" source="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_ena"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_ir_in_0_" source="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_ir_in_0_"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_ir_in_1_" source="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_ir_in_1_"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_ir_in_2_" source="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_ir_in_2_"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_ir_in_3_" source="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_ir_in_3_"/>
+      </inputs>
+      <outputs>
+        <port name="source[0]"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_ir_out_0_"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_ir_out_1_"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_ir_out_2_"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_ir_out_3_"/>
+        <port name="jtag.bp.ctrl_ctrl_v_in_system_sources_probes_0_issp_impl_tdo"/>
+      </outputs>
+    </node>
+    <node hpath="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|altsource_probe:issp_impl" instance_id="4" mfg_id="110" node_id="9" sld_node_info="0x486E04" version="0">
+      <parameters>
+        <parameter name="lpm_type" type="string" value="altsource_probe"/>
+        <parameter name="lpm_hint" type="string" value="UNUSED"/>
+        <parameter name="sld_auto_instance_index" type="string" value="YES"/>
+        <parameter name="sld_instance_index" type="dec" value="0"/>
+        <parameter name="SLD_NODE_INFO" type="dec" value="4746752"/>
+        <parameter name="sld_ir_width" type="dec" value="4"/>
+        <parameter name="instance_id" type="string" value="NONE"/>
+        <parameter name="probe_width" type="dec" value="16"/>
+        <parameter name="source_width" type="dec" value="1"/>
+        <parameter name="source_initial_value" type="string" value="0"/>
+        <parameter name="enable_metastability" type="string" value="NO"/>
+      </parameters>
+      <inputs>
+        <port name="probe[0]" source="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[0]"/>
+        <port name="probe[1]" source="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[1]"/>
+        <port name="probe[2]" source="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[2]"/>
+        <port name="probe[3]" source="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[3]"/>
+        <port name="probe[4]" source="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[4]"/>
+        <port name="probe[5]" source="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[5]"/>
+        <port name="probe[6]" source="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[6]"/>
+        <port name="probe[7]" source="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[7]"/>
+        <port name="probe[8]" source="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[8]"/>
+        <port name="probe[9]" source="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[9]"/>
+        <port name="probe[10]" source="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[10]"/>
+        <port name="probe[11]" source="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[11]"/>
+        <port name="probe[12]" source="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[12]"/>
+        <port name="probe[13]" source="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[13]"/>
+        <port name="probe[14]" source="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[14]"/>
+        <port name="probe[15]" source="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[15]"/>
+        <port name="source_clk" source="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|source_clk"/>
+        <port name="source_ena" source="a_b_alu:ab_alu|test_probes:a_reg_v|altsource_probe_top:in_system_sources_probes_0|source_ena"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_raw_tck" source="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_raw_tck"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_tdi" source="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_tdi"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_usr1" source="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_usr1"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_cdr" source="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_cdr"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_sdr" source="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_sdr"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_e1dr" source="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_e1dr"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_udr" source="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_udr"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_cir" source="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_cir"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_uir" source="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_uir"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_tlr" source="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_tlr"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_clr" source="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_clr"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_ena" source="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_ena"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_ir_in_0_" source="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_ir_in_0_"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_ir_in_1_" source="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_ir_in_1_"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_ir_in_2_" source="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_ir_in_2_"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_ir_in_3_" source="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_ir_in_3_"/>
+      </inputs>
+      <outputs>
+        <port name="source[0]"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_ir_out_0_"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_ir_out_1_"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_ir_out_2_"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_ir_out_3_"/>
+        <port name="jtag.bp.ab_alu_a_reg_v_in_system_sources_probes_0_issp_impl_tdo"/>
+      </outputs>
+    </node>
+    <node hpath="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|altsource_probe:issp_impl" instance_id="5" mfg_id="110" node_id="9" sld_node_info="0x486E05" version="0">
+      <parameters>
+        <parameter name="lpm_type" type="string" value="altsource_probe"/>
+        <parameter name="lpm_hint" type="string" value="UNUSED"/>
+        <parameter name="sld_auto_instance_index" type="string" value="YES"/>
+        <parameter name="sld_instance_index" type="dec" value="0"/>
+        <parameter name="SLD_NODE_INFO" type="dec" value="4746752"/>
+        <parameter name="sld_ir_width" type="dec" value="4"/>
+        <parameter name="instance_id" type="string" value="NONE"/>
+        <parameter name="probe_width" type="dec" value="16"/>
+        <parameter name="source_width" type="dec" value="1"/>
+        <parameter name="source_initial_value" type="string" value="0"/>
+        <parameter name="enable_metastability" type="string" value="NO"/>
+      </parameters>
+      <inputs>
+        <port name="probe[0]" source="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[0]"/>
+        <port name="probe[1]" source="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[1]"/>
+        <port name="probe[2]" source="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[2]"/>
+        <port name="probe[3]" source="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[3]"/>
+        <port name="probe[4]" source="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[4]"/>
+        <port name="probe[5]" source="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[5]"/>
+        <port name="probe[6]" source="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[6]"/>
+        <port name="probe[7]" source="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[7]"/>
+        <port name="probe[8]" source="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[8]"/>
+        <port name="probe[9]" source="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[9]"/>
+        <port name="probe[10]" source="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[10]"/>
+        <port name="probe[11]" source="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[11]"/>
+        <port name="probe[12]" source="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[12]"/>
+        <port name="probe[13]" source="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[13]"/>
+        <port name="probe[14]" source="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[14]"/>
+        <port name="probe[15]" source="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[15]"/>
+        <port name="source_clk" source="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|source_clk"/>
+        <port name="source_ena" source="a_b_alu:ab_alu|test_probes:b_reg_v|altsource_probe_top:in_system_sources_probes_0|source_ena"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_raw_tck" source="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_raw_tck"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_tdi" source="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_tdi"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_usr1" source="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_usr1"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_cdr" source="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_cdr"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_sdr" source="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_sdr"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_e1dr" source="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_e1dr"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_udr" source="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_udr"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_cir" source="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_cir"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_uir" source="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_uir"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_tlr" source="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_tlr"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_clr" source="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_clr"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_ena" source="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_ena"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_ir_in_0_" source="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_ir_in_0_"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_ir_in_1_" source="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_ir_in_1_"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_ir_in_2_" source="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_ir_in_2_"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_ir_in_3_" source="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_ir_in_3_"/>
+      </inputs>
+      <outputs>
+        <port name="source[0]"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_ir_out_0_"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_ir_out_1_"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_ir_out_2_"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_ir_out_3_"/>
+        <port name="jtag.bp.ab_alu_b_reg_v_in_system_sources_probes_0_issp_impl_tdo"/>
+      </outputs>
+    </node>
+    <node hpath="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|altsource_probe:issp_impl" instance_id="6" mfg_id="110" node_id="9" sld_node_info="0x486E06" version="0">
+      <parameters>
+        <parameter name="lpm_type" type="string" value="altsource_probe"/>
+        <parameter name="lpm_hint" type="string" value="UNUSED"/>
+        <parameter name="sld_auto_instance_index" type="string" value="YES"/>
+        <parameter name="sld_instance_index" type="dec" value="0"/>
+        <parameter name="SLD_NODE_INFO" type="dec" value="4746752"/>
+        <parameter name="sld_ir_width" type="dec" value="4"/>
+        <parameter name="instance_id" type="string" value="NONE"/>
+        <parameter name="probe_width" type="dec" value="16"/>
+        <parameter name="source_width" type="dec" value="1"/>
+        <parameter name="source_initial_value" type="string" value="0"/>
+        <parameter name="enable_metastability" type="string" value="NO"/>
+      </parameters>
+      <inputs>
+        <port name="probe[0]" source="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[0]"/>
+        <port name="probe[1]" source="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[1]"/>
+        <port name="probe[2]" source="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[2]"/>
+        <port name="probe[3]" source="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[3]"/>
+        <port name="probe[4]" source="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[4]"/>
+        <port name="probe[5]" source="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[5]"/>
+        <port name="probe[6]" source="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[6]"/>
+        <port name="probe[7]" source="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[7]"/>
+        <port name="probe[8]" source="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[8]"/>
+        <port name="probe[9]" source="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[9]"/>
+        <port name="probe[10]" source="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[10]"/>
+        <port name="probe[11]" source="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[11]"/>
+        <port name="probe[12]" source="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[12]"/>
+        <port name="probe[13]" source="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[13]"/>
+        <port name="probe[14]" source="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[14]"/>
+        <port name="probe[15]" source="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|probe[15]"/>
+        <port name="source_clk" source="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|source_clk"/>
+        <port name="source_ena" source="a_b_alu:ab_alu|test_probes:alu_reg_v|altsource_probe_top:in_system_sources_probes_0|source_ena"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_raw_tck" source="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_raw_tck"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_tdi" source="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_tdi"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_usr1" source="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_usr1"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_cdr" source="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_cdr"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_sdr" source="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_sdr"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_e1dr" source="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_e1dr"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_udr" source="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_udr"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_cir" source="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_cir"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_uir" source="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_uir"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_tlr" source="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_jtag_state_tlr"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_clr" source="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_clr"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_ena" source="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_ena"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_ir_in_0_" source="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_ir_in_0_"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_ir_in_1_" source="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_ir_in_1_"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_ir_in_2_" source="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_ir_in_2_"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_ir_in_3_" source="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_ir_in_3_"/>
+      </inputs>
+      <outputs>
+        <port name="source[0]"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_ir_out_0_"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_ir_out_1_"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_ir_out_2_"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_ir_out_3_"/>
+        <port name="jtag.bp.ab_alu_alu_reg_v_in_system_sources_probes_0_issp_impl_tdo"/>
+      </outputs>
+    </node>
+    <node hpath="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|altsource_probe:issp_impl" instance_id="7" mfg_id="110" node_id="9" sld_node_info="0x486E07" version="0">
+      <parameters>
+        <parameter name="lpm_type" type="string" value="altsource_probe"/>
+        <parameter name="lpm_hint" type="string" value="UNUSED"/>
+        <parameter name="sld_auto_instance_index" type="string" value="YES"/>
+        <parameter name="sld_instance_index" type="dec" value="0"/>
+        <parameter name="SLD_NODE_INFO" type="dec" value="4746752"/>
+        <parameter name="sld_ir_width" type="dec" value="4"/>
+        <parameter name="instance_id" type="string" value="NONE"/>
+        <parameter name="probe_width" type="dec" value="16"/>
+        <parameter name="source_width" type="dec" value="1"/>
+        <parameter name="source_initial_value" type="string" value="0"/>
+        <parameter name="enable_metastability" type="string" value="NO"/>
+      </parameters>
+      <inputs>
+        <port name="probe[0]" source="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[0]"/>
+        <port name="probe[1]" source="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[1]"/>
+        <port name="probe[2]" source="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[2]"/>
+        <port name="probe[3]" source="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[3]"/>
+        <port name="probe[4]" source="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[4]"/>
+        <port name="probe[5]" source="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[5]"/>
+        <port name="probe[6]" source="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[6]"/>
+        <port name="probe[7]" source="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[7]"/>
+        <port name="probe[8]" source="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[8]"/>
+        <port name="probe[9]" source="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[9]"/>
+        <port name="probe[10]" source="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[10]"/>
+        <port name="probe[11]" source="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[11]"/>
+        <port name="probe[12]" source="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[12]"/>
+        <port name="probe[13]" source="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[13]"/>
+        <port name="probe[14]" source="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[14]"/>
+        <port name="probe[15]" source="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|probe[15]"/>
+        <port name="source_clk" source="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|source_clk"/>
+        <port name="source_ena" source="output_register:out|test_probes:output_data|altsource_probe_top:in_system_sources_probes_0|source_ena"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_raw_tck" source="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_raw_tck"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_tdi" source="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_tdi"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_usr1" source="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_usr1"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_jtag_state_cdr" source="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_jtag_state_cdr"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_jtag_state_sdr" source="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_jtag_state_sdr"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_jtag_state_e1dr" source="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_jtag_state_e1dr"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_jtag_state_udr" source="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_jtag_state_udr"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_jtag_state_cir" source="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_jtag_state_cir"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_jtag_state_uir" source="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_jtag_state_uir"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_jtag_state_tlr" source="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_jtag_state_tlr"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_clr" source="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_clr"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_ena" source="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_ena"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_ir_in_0_" source="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_ir_in_0_"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_ir_in_1_" source="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_ir_in_1_"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_ir_in_2_" source="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_ir_in_2_"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_ir_in_3_" source="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_ir_in_3_"/>
+      </inputs>
+      <outputs>
+        <port name="source[0]"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_ir_out_0_"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_ir_out_1_"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_ir_out_2_"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_ir_out_3_"/>
+        <port name="jtag.bp.out_output_data_in_system_sources_probes_0_issp_impl_tdo"/>
+      </outputs>
+    </node>
+  </node_info>
+  <sld_infos>
+    <sld_info hpath="a_b_alu:ab_alu|test_probes:a_reg_v" name="a_reg_v">
+      <assignment_values>
+        <assignment_value text="QSYS_NAME test_probes HAS_SOPCINFO 1 GENERATION_ID 1773929026"/>
+      </assignment_values>
+      <parameters/>
+    </sld_info>
+    <sld_info hpath="a_b_alu:ab_alu|test_probes:alu_reg_v" name="alu_reg_v">
+      <assignment_values>
+        <assignment_value text="QSYS_NAME test_probes HAS_SOPCINFO 1 GENERATION_ID 1773929026"/>
+      </assignment_values>
+      <parameters/>
+    </sld_info>
+    <sld_info hpath="a_b_alu:ab_alu|test_probes:b_reg_v" name="b_reg_v">
+      <assignment_values>
+        <assignment_value text="QSYS_NAME test_probes HAS_SOPCINFO 1 GENERATION_ID 1773929026"/>
+      </assignment_values>
+      <parameters/>
+    </sld_info>
+    <sld_info hpath="control_logic:ctrl|test_probes:address_v" name="address_v">
+      <assignment_values>
+        <assignment_value text="QSYS_NAME test_probes HAS_SOPCINFO 1 GENERATION_ID 1773929026"/>
+      </assignment_values>
+      <parameters/>
+    </sld_info>
+    <sld_info hpath="control_logic:ctrl|test_probes:ctrl_v" name="ctrl_v">
+      <assignment_values>
+        <assignment_value text="QSYS_NAME test_probes HAS_SOPCINFO 1 GENERATION_ID 1773929026"/>
+      </assignment_values>
+      <parameters/>
+    </sld_info>
+    <sld_info hpath="control_logic:ctrl|test_probes:instruction_v" name="instruction_v">
+      <assignment_values>
+        <assignment_value text="QSYS_NAME test_probes HAS_SOPCINFO 1 GENERATION_ID 1773929026"/>
+      </assignment_values>
+      <parameters/>
+    </sld_info>
+    <sld_info hpath="output_register:out|test_probes:output_data" name="output_data">
+      <assignment_values>
+        <assignment_value text="QSYS_NAME test_probes HAS_SOPCINFO 1 GENERATION_ID 1773929026"/>
+      </assignment_values>
+      <parameters/>
+    </sld_info>
+    <sld_info hpath="program_counter:pc|test_probes:count_value" name="count_value">
+      <assignment_values>
+        <assignment_value text="QSYS_NAME test_probes HAS_SOPCINFO 1 GENERATION_ID 1773929026"/>
+      </assignment_values>
+      <parameters/>
+    </sld_info>
+    <sld_info hpath="sld_hub:auto_hub|alt_sld_fab:\instrumentation_fabric_with_node_gen:instrumentation_fabric" library="alt_sld_fab" name="instrumentation_fabric">
+      <assignment_values>
+        <assignment_value text="QSYS_NAME alt_sld_fab HAS_SOPCINFO 1"/>
+      </assignment_values>
+      <parameters/>
+    </sld_info>
+  </sld_infos>
+</sld_project_info>

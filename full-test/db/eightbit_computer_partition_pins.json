@@ -1,0 +1,141 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "MI",
+					"strict" : false
+				},
+				{
+					"name" : "RI",
+					"strict" : false
+				},
+				{
+					"name" : "RO",
+					"strict" : false
+				},
+				{
+					"name" : "HLT",
+					"strict" : false
+				},
+				{
+					"name" : "SS_Out[0]",
+					"strict" : false
+				},
+				{
+					"name" : "SS_Out[1]",
+					"strict" : false
+				},
+				{
+					"name" : "SS_Out[2]",
+					"strict" : false
+				},
+				{
+					"name" : "SS_Out[3]",
+					"strict" : false
+				},
+				{
+					"name" : "SS_Out[4]",
+					"strict" : false
+				},
+				{
+					"name" : "SS_Out[5]",
+					"strict" : false
+				},
+				{
+					"name" : "SS_Out[6]",
+					"strict" : false
+				},
+				{
+					"name" : "SS_Sel[0]",
+					"strict" : false
+				},
+				{
+					"name" : "SS_Sel[1]",
+					"strict" : false
+				},
+				{
+					"name" : "SS_Sel[2]",
+					"strict" : false
+				},
+				{
+					"name" : "led[0]",
+					"strict" : false
+				},
+				{
+					"name" : "led[1]",
+					"strict" : false
+				},
+				{
+					"name" : "led[2]",
+					"strict" : false
+				},
+				{
+					"name" : "led[3]",
+					"strict" : false
+				},
+				{
+					"name" : "bus[0]",
+					"strict" : false
+				},
+				{
+					"name" : "bus[1]",
+					"strict" : false
+				},
+				{
+					"name" : "bus[2]",
+					"strict" : false
+				},
+				{
+					"name" : "bus[3]",
+					"strict" : false
+				},
+				{
+					"name" : "bus[4]",
+					"strict" : false
+				},
+				{
+					"name" : "bus[5]",
+					"strict" : false
+				},
+				{
+					"name" : "bus[6]",
+					"strict" : false
+				},
+				{
+					"name" : "bus[7]",
+					"strict" : false
+				},
+				{
+					"name" : "reset_btn",
+					"strict" : false
+				},
+				{
+					"name" : "clock",
+					"strict" : false
+				},
+				{
+					"name" : "fast_clock",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tms",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tck",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tdi",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tdo",
+					"strict" : false
+				}
+			]
+		}
+	]
+}
