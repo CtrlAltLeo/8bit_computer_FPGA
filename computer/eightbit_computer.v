@@ -14,20 +14,6 @@ module computer(input clock,
 				output wire [3:0] led
 				);
 					
-//these are deprecated through use of control word wire
-/*
-wire Instruction_In;
-wire Instruction_Out;
-wire Load_A;
-wire Write_A;
-wire Load_B;
-wire Write_ALU;
-wire Sub;
-wire Load_O;
-wire Enable_Counter;
-wire Counter_Out;
-wire Counter_In;
-*/
 wire Counter_Clear; //not sure where this goes in control word
 wire Output_Clear; //also currently still in use
 /*
@@ -42,13 +28,10 @@ wire [15:0] control_word;
 assign MI = control_word[14];
 assign RI = control_word[13];
 assign RO = control_word[12];
-assign HLT = control_word[15];
+assign HLT = ~control_word[15];
 //assign CLR =
 //^^^not sure what this one maps to tbh
 
-
-// Temp Drivers
-assign Enable_Counter = 1;
 
 // Program Counter
 program_counter pc(
