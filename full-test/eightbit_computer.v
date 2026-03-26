@@ -42,7 +42,7 @@ wire [15:0] control_word;
 assign MI = control_word[14];
 assign RI = control_word[13];
 assign RO = control_word[12];
-assign HLT = control_word[15];
+assign HLT = ~control_word[15];
 //assign CLR =
 //^^^not sure what this one maps to tbh
 

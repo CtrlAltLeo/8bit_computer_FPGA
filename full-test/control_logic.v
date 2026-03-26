@@ -83,11 +83,12 @@ module control_logic(
             7'b1000001: ctrl_wd = 16'h1480;
             7'b1000010: ctrl_wd = 16'h0002;
             
-            default: ctrl_wd = 16'hEFEF;
+            default: ctrl_wd = 16'h0000;
         endcase
     end
 	 
 	 //probes
+	 
 	 	test_probes instruction_v (
 		.probe  (instruction)   //  probes.probe
 	);

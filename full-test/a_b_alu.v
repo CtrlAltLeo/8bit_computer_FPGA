@@ -60,7 +60,7 @@ assign bus = alu_out ? alu_value : 8'bz;
 
 //ALU probe
 	test_probes alu_reg_v (
-		.probe  (alue_value)   //  probes.probe
+		.probe  (alu_value)   //  probes.probe
 	);
 
 endmodule
