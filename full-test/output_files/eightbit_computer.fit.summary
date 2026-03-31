@@ -1,11 +1,11 @@
-Fitter Status : Successful - Tue Mar 24 09:06:11 2026
+Fitter Status : Successful - Tue Mar 31 09:18:23 2026
 Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
 Revision Name : eightbit_computer
 Top-level Entity Name : eightbit_computer
 Family : Cyclone 10 LP
 Device : 10CL025YU256I7G
 Timing Models : Final
-Total logic elements : 797 / 24,624 ( 3 % )
+Total logic elements : 793 / 24,624 ( 3 % )
     Total combinational functions : 775 / 24,624 ( 3 % )
     Dedicated logic registers : 395 / 24,624 ( 2 % )
 Total registers : 395

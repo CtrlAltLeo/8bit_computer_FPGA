@@ -2070,14 +2070,14 @@ alu_out => bus[4].OE
 alu_out => bus[5].OE
 alu_out => bus[6].OE
 alu_out => bus[7].OE
-subtract => alu_value[7].OUTPUTSELECT
-subtract => alu_value[6].OUTPUTSELECT
-subtract => alu_value[5].OUTPUTSELECT
-subtract => alu_value[4].OUTPUTSELECT
-subtract => alu_value[3].OUTPUTSELECT
-subtract => alu_value[2].OUTPUTSELECT
-subtract => alu_value[1].OUTPUTSELECT
-subtract => alu_value[0].OUTPUTSELECT
+subtract => alu_value.OUTPUTSELECT
+subtract => alu_value.OUTPUTSELECT
+subtract => alu_value.OUTPUTSELECT
+subtract => alu_value.OUTPUTSELECT
+subtract => alu_value.OUTPUTSELECT
+subtract => alu_value.OUTPUTSELECT
+subtract => alu_value.OUTPUTSELECT
+subtract => alu_value.OUTPUTSELECT
 
 
 |eightbit_computer|a_b_alu:ab_alu|test_probes:a_reg_v

@@ -39,16 +39,16 @@ wire [15:0] control_word;
 //HLT MI RI RO | IO II CO CI | CE AO AI ALO | SUB BI DI unused
 //15  14 13 12   11 10  9  8    7  6  5   4     3  2  1  0
 
-assign MI = control_word[14];
+assign MI = ~control_word[14];
 assign RI = control_word[13];
-assign RO = control_word[12];
+assign RO = ~control_word[12];
 assign HLT = ~control_word[15];
 //assign CLR =
 //^^^not sure what this one maps to tbh
 
 
 // Temp Drivers
-assign Enable_Counter = 1;
+//assign Enable_Counter = 1;
 
 // Program Counter
 program_counter pc(
