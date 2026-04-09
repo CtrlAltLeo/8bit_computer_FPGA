@@ -1,10 +1,10 @@
-Analysis & Synthesis Status : Successful - Thu Apr  2 08:15:56 2026
+Analysis & Synthesis Status : Successful - Thu Apr  9 09:23:48 2026
 Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
 Revision Name : eightbit_computer
 Top-level Entity Name : eightbit_computer
 Family : Cyclone 10 LP
-Total logic elements : 811
-    Total combinational functions : 775
+Total logic elements : 810
+    Total combinational functions : 774
     Dedicated logic registers : 395
 Total registers : 395
 Total pins : 31

@@ -108,11 +108,11 @@
 					"strict" : false
 				},
 				{
-					"name" : "reset_btn",
+					"name" : "clock",
 					"strict" : false
 				},
 				{
-					"name" : "clock",
+					"name" : "reset_btn",
 					"strict" : false
 				},
 				{

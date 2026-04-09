@@ -79,7 +79,7 @@ instruction_register ir(
 //Control logic
 control_logic ctrl(
 	.clock(clock),
-	.reset(Reset),
+	//.reset(Reset),
 	.ctrl_wd(control_word),
 	.instruction(inst_reg_to_ctrl)
 	);

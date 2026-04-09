@@ -1,6 +1,6 @@
 module control_logic(
     input clock,
-    input reset,
+    //input reset,
     //control signals
     output reg [15:0] ctrl_wd,
     //HLT MI RI RO | IO II CO CI |
@@ -12,12 +12,13 @@ module control_logic(
     
     //control counter
     reg [2:0] count = 3'b0;
-    reg count_clear = 1'b0;
+    //reg count_clear = 1'b0;
 
     always @(negedge clock) begin
-        if (count_clear || count == 3'd4 || reset)
-            count <= 3'b0;
-        else
+        //if (count_clear || count == 3'b100 || reset)
+		  /*if (count == 3'b100)
+            count <= 3'b000;
+        else*/
             count <= count + 1;
     end
     

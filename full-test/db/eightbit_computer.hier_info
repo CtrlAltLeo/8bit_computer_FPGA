@@ -1,6 +1,6 @@
 |eightbit_computer
 clock => clock.IN4
-reset_btn => Reset.IN4
+reset_btn => Reset.IN3
 fast_clock => fast_clock.IN1
 bus[0] <> program_counter:pc.bus
 bus[0] <> instruction_register:ir.bus
@@ -596,7 +596,6 @@ instruction[7] <= instruction[7]~reg0.DB_MAX_OUTPUT_PORT_TYPE
 clock => count[0].CLK
 clock => count[1].CLK
 clock => count[2].CLK
-reset => always0.IN1
 ctrl_wd[0] <= ctrl_wd[0].DB_MAX_OUTPUT_PORT_TYPE
 ctrl_wd[1] <= ctrl_wd[1].DB_MAX_OUTPUT_PORT_TYPE
 ctrl_wd[2] <= ctrl_wd[2].DB_MAX_OUTPUT_PORT_TYPE
